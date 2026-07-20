@@ -1,0 +1,381 @@
+{
+  "mes": "2026-07",
+  "dias": [
+    {
+      "fecha": "2026-07-01",
+      "tiempo_liturgico": "Tiempo Ordinario, XIII semana",
+      "color": "verde",
+      "santo": "Miércoles de la XIII Semana del Tiempo Ordinario",
+      "lecturas": {
+        "primera": { "cita": "Amós 5, 14-15. 21-24", "texto": "" },
+        "salmo": { "cita": "Salmo 49, 7. 8-9. 10-11. 12-13. 16bc-17", "texto": "" },
+        "evangelio": { "cita": "Mateo 8, 28-34", "texto": "" }
+      },
+      "reflexion": "Los habitantes de aquella región prefirieron pedirle a Jesús que se marchara antes que aceptar el cambio que su presencia traía. A veces también nosotros preferimos la comodidad de lo conocido al milagro que nos desinstala. Pidamos la valentía de acoger a Cristo aunque trastoque nuestros esquemas."
+    },
+    {
+      "fecha": "2026-07-02",
+      "tiempo_liturgico": "Tiempo Ordinario, XIII semana",
+      "color": "verde",
+      "santo": "Jueves de la XIII Semana del Tiempo Ordinario",
+      "lecturas": {
+        "primera": { "cita": "Amós 7, 10-17", "texto": "" },
+        "salmo": { "cita": "Salmo 18, 8. 9. 10. 11", "texto": "" },
+        "evangelio": { "cita": "Mateo 9, 1-8", "texto": "" }
+      },
+      "reflexion": "Antes de sanar el cuerpo del paralítico, Jesús sana su alma perdonando sus pecados. Nos recuerda que la curación más honda que necesitamos no siempre es la que se ve por fuera. Confiemos en que su misericordia llega primero al corazón."
+    },
+    {
+      "fecha": "2026-07-03",
+      "tiempo_liturgico": "Tiempo Ordinario, XIII semana",
+      "color": "rojo",
+      "santo": "Santo Tomás, Apóstol",
+      "lecturas": {
+        "primera": { "cita": "Efesios 2, 19-22", "texto": "" },
+        "salmo": { "cita": "Salmo 116, 1. 2", "texto": "" },
+        "evangelio": { "cita": "Juan 20, 24-29", "texto": "" }
+      },
+      "reflexion": "Tomás necesitó tocar las llagas para creer, y Jesús no lo rechazó por su duda, sino que salió a su encuentro. Bienaventurados los que, sin ver, creemos y confiamos. Que nuestras propias dudas sean también un camino hacia una fe más honda."
+    },
+    {
+      "fecha": "2026-07-04",
+      "tiempo_liturgico": "Tiempo Ordinario, XIII semana",
+      "color": "verde",
+      "santo": "Sábado de la XIII Semana del Tiempo Ordinario",
+      "lecturas": {
+        "primera": { "cita": "Amós 9, 11-15", "texto": "" },
+        "salmo": { "cita": "Salmo 84, 9. 11-12. 13-14", "texto": "" },
+        "evangelio": { "cita": "Mateo 9, 14-17", "texto": "" }
+      },
+      "reflexion": "Jesús habla de vino nuevo en odres nuevos: su presencia no cabe en formas rígidas y gastadas. El Evangelio nos invita a renovar el corazón para que la alegría del Reino no se derrame ni se pierda. Dejemos que Dios renueve también nuestras costumbres."
+    },
+    {
+      "fecha": "2026-07-05",
+      "tiempo_liturgico": "Tiempo Ordinario, XIV Domingo (Ciclo C)",
+      "color": "verde",
+      "santo": "XIV Domingo del Tiempo Ordinario",
+      "lecturas": {
+        "primera": { "cita": "Zacarías 9, 9-10", "texto": "" },
+        "salmo": { "cita": "Salmo 144, 1-2. 8-9. 10-11. 13cd-14", "texto": "" },
+        "segunda": { "cita": "Romanos 8, 9. 11-13", "texto": "" },
+        "evangelio": { "cita": "Mateo 11, 25-30", "texto": "" }
+      },
+      "reflexion": "Jesús nos llama a acercarnos a él con la sencillez de los pequeños, prometiendo descanso a quienes cargan fatiga y peso. Su yugo es suave porque lo llevamos junto a él, nunca solos. Este domingo, entreguémosle nuestras cargas y aprendamos de su mansedumbre."
+    },
+    {
+      "fecha": "2026-07-06",
+      "tiempo_liturgico": "Tiempo Ordinario, XIV semana",
+      "color": "verde",
+      "santo": "Lunes de la XIV Semana del Tiempo Ordinario",
+      "lecturas": {
+        "primera": { "cita": "Oseas 2, 16. 17-18. 21-22", "texto": "" },
+        "salmo": { "cita": "Salmo 144, 2-3. 4-5. 6-7. 8-9", "texto": "" },
+        "evangelio": { "cita": "Mateo 9, 18-26", "texto": "" }
+      },
+      "reflexion": "La fe de un padre desesperado y de una mujer enferma desde hace años se encuentran con el mismo Jesús que no se cansa de sanar. Ambos se atrevieron a tocarlo o a pedirle, y no fueron defraudados. Que nuestra propia fe se atreva también a acercarse sin miedo."
+    },
+    {
+      "fecha": "2026-07-07",
+      "tiempo_liturgico": "Tiempo Ordinario, XIV semana",
+      "color": "verde",
+      "santo": "Martes de la XIV Semana del Tiempo Ordinario",
+      "lecturas": {
+        "primera": { "cita": "Oseas 8, 4-7. 11-13", "texto": "" },
+        "salmo": { "cita": "Salmo 113B, 3-4. 5-6. 7ab-8. 9-10", "texto": "" },
+        "evangelio": { "cita": "Mateo 9, 32-38", "texto": "" }
+      },
+      "reflexion": "Jesús mira a la multitud «como ovejas sin pastor» y su corazón se conmueve; la mies es mucha, pero los obreros son pocos. Esta imagen nos interpela a todos: ¿estamos dispuestos a ser enviados? Pidamos hoy por quienes discernís una vocación de servicio a la Iglesia."
+    },
+    {
+      "fecha": "2026-07-08",
+      "tiempo_liturgico": "Tiempo Ordinario, XIV semana",
+      "color": "verde",
+      "santo": "Miércoles de la XIV Semana del Tiempo Ordinario",
+      "lecturas": {
+        "primera": { "cita": "Oseas 10, 1-3. 7-8. 12", "texto": "" },
+        "salmo": { "cita": "Salmo 104, 2-3. 4-5. 6-7", "texto": "" },
+        "evangelio": { "cita": "Mateo 10, 1-7", "texto": "" }
+      },
+      "reflexion": "Jesús no actúa solo: elige a doce apóstoles y les comparte su propia autoridad para anunciar que el Reino de los cielos está cerca. La misión de la Iglesia nace de esa confianza compartida. Roguemos por nuestros pastores y por todo bautizado enviado a anunciar el Evangelio."
+    },
+    {
+      "fecha": "2026-07-09",
+      "tiempo_liturgico": "Tiempo Ordinario, XIV semana",
+      "color": "verde",
+      "santo": "Jueves de la XIV Semana del Tiempo Ordinario",
+      "lecturas": {
+        "primera": { "cita": "Oseas 11, 1-4. 8-9", "texto": "" },
+        "salmo": { "cita": "Salmo 79, 2ac y 3b. 15-16", "texto": "" },
+        "evangelio": { "cita": "Mateo 10, 7-15", "texto": "" }
+      },
+      "reflexion": "«Lo que han recibido gratis, denlo gratis»: Jesús pide a sus discípulos anunciar sin cobrar, viviendo confiados en la providencia. Su Evangelio no es mercancía, sino regalo que se comparte con el corazón abierto. Que también nosotros demos de lo que hemos recibido sin buscar recompensa."
+    },
+    {
+      "fecha": "2026-07-10",
+      "tiempo_liturgico": "Tiempo Ordinario, XIV semana",
+      "color": "verde",
+      "santo": "Viernes de la XIV Semana del Tiempo Ordinario",
+      "lecturas": {
+        "primera": { "cita": "Oseas 14, 2-10", "texto": "" },
+        "salmo": { "cita": "Salmo 50, 3-4. 8-9. 12-13. 14 y 17", "texto": "" },
+        "evangelio": { "cita": "Mateo 10, 16-23", "texto": "" }
+      },
+      "reflexion": "Jesús envía a sus discípulos «como ovejas en medio de lobos», anticipando incomprensión y dificultad, pero prometiendo que el Espíritu hablará por ellos. Anunciar el Evangelio hoy también exige valentía y confianza. No temamos: quien persevera hasta el final se salvará."
+    },
+    {
+      "fecha": "2026-07-11",
+      "tiempo_liturgico": "Tiempo Ordinario, XIV semana",
+      "color": "blanco",
+      "santo": "San Benito, abad",
+      "lecturas": {
+        "primera": { "cita": "Isaías 6, 1-8", "texto": "" },
+        "salmo": { "cita": "Salmo 92, 1ab. 1c-2. 5", "texto": "" },
+        "evangelio": { "cita": "Mateo 10, 24-33", "texto": "" }
+      },
+      "reflexion": "San Benito enseñó con su vida que «ora et labora» construye discípulos que no temen a quienes solo pueden dañar el cuerpo, sino que confían en el Padre que cuida hasta de los pajarillos. Su ejemplo de estabilidad y oración sigue siendo escuela para la Iglesia. Que aprendamos de él a no tener miedo de confesar a Cristo."
+    },
+    {
+      "fecha": "2026-07-12",
+      "tiempo_liturgico": "Tiempo Ordinario, XV Domingo (Ciclo C)",
+      "color": "verde",
+      "santo": "XV Domingo del Tiempo Ordinario",
+      "lecturas": {
+        "primera": { "cita": "Isaías 55, 10-11", "texto": "" },
+        "salmo": { "cita": "Salmo 64, 10abcd. 10e-11. 12-13. 14", "texto": "" },
+        "segunda": { "cita": "Romanos 8, 18-23", "texto": "" },
+        "evangelio": { "cita": "Mateo 13, 1-23", "texto": "" }
+      },
+      "reflexion": "La parábola del sembrador nos invita a examinar qué tipo de terreno somos para la Palabra de Dios: camino, pedregal, zarzas o tierra buena. Dios siembra con generosidad, sin calcular el fruto, confiando en que su Palabra nunca vuelve vacía. Pidamos un corazón dispuesto a acoger la semilla y dejarla fructificar."
+    },
+    {
+      "fecha": "2026-07-13",
+      "tiempo_liturgico": "Tiempo Ordinario, XV semana",
+      "color": "verde",
+      "santo": "Lunes de la XV Semana del Tiempo Ordinario",
+      "lecturas": {
+        "primera": { "cita": "Isaías 1, 10-17", "texto": "" },
+        "salmo": { "cita": "Salmo 49, 8-9. 16bc-17. 21 y 23", "texto": "" },
+        "evangelio": { "cita": "Mateo 10, 34–11, 1", "texto": "" }
+      },
+      "reflexion": "Seguir a Jesús puede traer tensiones incluso dentro de la propia familia, porque exige poner a Dios por encima de todo lo demás. No se trata de buscar el conflicto, sino de no anteponer nada al amor de Cristo. Quien pierde su vida por él, la encuentra de verdad."
+    },
+    {
+      "fecha": "2026-07-14",
+      "tiempo_liturgico": "Tiempo Ordinario, XV semana",
+      "color": "blanco",
+      "santo": "San Camilo de Lellis, presbítero",
+      "lecturas": {
+        "primera": { "cita": "Isaías 7, 1-9", "texto": "" },
+        "salmo": { "cita": "Salmo 47, 2-3a. 3b-4. 5-6. 7-8", "texto": "" },
+        "evangelio": { "cita": "Mateo 11, 20-24", "texto": "" }
+      },
+      "reflexion": "Jesús reprocha a las ciudades que vieron sus milagros y no se convirtieron; el don recibido pide una respuesta. San Camilo, patrono de los enfermos y de quienes los cuidan, sí supo responder entregando su vida a servir a Cristo en los más frágiles. Que su ejemplo nos anime a convertir lo que hemos recibido en servicio concreto."
+    },
+    {
+      "fecha": "2026-07-15",
+      "tiempo_liturgico": "Tiempo Ordinario, XV semana",
+      "color": "blanco",
+      "santo": "San Buenaventura, obispo y doctor de la Iglesia",
+      "lecturas": {
+        "primera": { "cita": "Isaías 10, 5-7. 13-16", "texto": "" },
+        "salmo": { "cita": "Salmo 93, 5-6. 7-8. 9-10. 14-15", "texto": "" },
+        "evangelio": { "cita": "Mateo 11, 25-27", "texto": "" }
+      },
+      "reflexion": "Jesús bendice al Padre porque ha revelado sus misterios a los sencillos, no a los que se creen sabios y entendidos. San Buenaventura, doctor de la Iglesia, unió sabiduría teológica y humildad de corazón. Pidámosle que nos ayude a buscar a Dios con inteligencia y también con sencillez."
+    },
+    {
+      "fecha": "2026-07-16",
+      "tiempo_liturgico": "Tiempo Ordinario, XV semana",
+      "color": "verde",
+      "santo": "Jueves de la XV Semana del Tiempo Ordinario",
+      "lecturas": {
+        "primera": { "cita": "Isaías 26, 7-9. 12. 16-19", "texto": "" },
+        "salmo": { "cita": "Salmo 101, 13-14ab y 15. 16-18. 19-21", "texto": "" },
+        "evangelio": { "cita": "Mateo 11, 28-30", "texto": "" }
+      },
+      "reflexion": "«Vengan a mí todos los que están cansados y agobiados, y yo los aliviaré»: pocas frases del Evangelio son tan consoladoras como esta. Jesús no promete quitarnos toda carga, sino cargarla junto a nosotros con su yugo suave. Hoy, dejemos que él tome parte del peso que llevamos."
+    },
+    {
+      "fecha": "2026-07-17",
+      "tiempo_liturgico": "Tiempo Ordinario, XV semana",
+      "color": "verde",
+      "santo": "Viernes de la XV Semana del Tiempo Ordinario",
+      "lecturas": {
+        "primera": { "cita": "Isaías 38, 1-6. 21-22. 7-8", "texto": "" },
+        "salmo": { "cita": "Isaías 38, 10. 11. 12abcd. 16", "texto": "" },
+        "evangelio": { "cita": "Mateo 12, 1-8", "texto": "" }
+      },
+      "reflexion": "Los fariseos se escandalizan porque los discípulos arrancan espigas en sábado, pero Jesús recuerda que la ley existe para el bien del hombre, no al revés. Él mismo, Señor del sábado, pide misericordia antes que sacrificio. Que nuestras prácticas religiosas nunca ahoguen la compasión."
+    },
+    {
+      "fecha": "2026-07-18",
+      "tiempo_liturgico": "Tiempo Ordinario, XV semana",
+      "color": "verde",
+      "santo": "Sábado de la XV Semana del Tiempo Ordinario",
+      "lecturas": {
+        "primera": { "cita": "Miqueas 2, 1-5", "texto": "" },
+        "salmo": { "cita": "Salmo 9, 22-23. 24-25. 28. 29. 35", "texto": "" },
+        "evangelio": { "cita": "Mateo 12, 14-21", "texto": "" }
+      },
+      "reflexion": "Frente a quienes traman hacerle daño, Jesús no responde con fuerza sino retirándose, cumpliendo la profecía del siervo manso que «no quebrará la caña cascada». Su fortaleza se manifiesta en la humildad, no en la violencia. Aprendamos de él a responder al mal con mansedumbre y firmeza interior."
+    },
+    {
+      "fecha": "2026-07-19",
+      "tiempo_liturgico": "Tiempo Ordinario, XVI Domingo (Ciclo C)",
+      "color": "verde",
+      "santo": "XVI Domingo del Tiempo Ordinario",
+      "lecturas": {
+        "primera": { "cita": "Sabiduría 12, 13. 16-19", "texto": "" },
+        "salmo": { "cita": "Salmo 85, 5-6. 9-10. 15-16a", "texto": "" },
+        "segunda": { "cita": "Romanos 8, 26-27", "texto": "" },
+        "evangelio": { "cita": "Mateo 13, 24-43", "texto": "" }
+      },
+      "reflexion": "El trigo y la cizaña crecen juntos hasta la cosecha porque Dios es paciente con el bien y el mal que conviven en el mundo y en nuestro propio corazón. La semilla de mostaza y la levadura nos recuerdan que el Reino crece silenciosamente, sin prisa pero sin pausa. Confiemos en la paciencia de Dios más que en nuestra propia urgencia por juzgar."
+    },
+    {
+      "fecha": "2026-07-20",
+      "tiempo_liturgico": "Tiempo Ordinario, XVI semana",
+      "color": "verde",
+      "santo": "Lunes de la XVI Semana del Tiempo Ordinario",
+      "lecturas": {
+        "primera": { "cita": "Miqueas 6, 1-4. 6-8", "texto": "" },
+        "salmo": { "cita": "Salmo 49, 5-6. 8-9. 16bc-17. 21 y 23", "texto": "" },
+        "evangelio": { "cita": "Mateo 12, 38-42", "texto": "" }
+      },
+      "reflexion": "Piden a Jesús una señal, pero él ofrece algo mayor que cualquier prodigio: su propia entrega, prefigurada en Jonás. Buscar señales espectaculares puede distraernos de reconocer a Dios en lo cotidiano. Pidamos ojos capaces de ver su presencia sin exigir pruebas."
+    },
+    {
+      "fecha": "2026-07-21",
+      "tiempo_liturgico": "Tiempo Ordinario, XVI semana",
+      "color": "verde",
+      "santo": "Martes de la XVI Semana del Tiempo Ordinario",
+      "lecturas": {
+        "primera": { "cita": "Miqueas 7, 14-15. 18-20", "texto": "" },
+        "salmo": { "cita": "Salmo 84, 2-4. 5-6. 7-8", "texto": "" },
+        "evangelio": { "cita": "Mateo 12, 46-50", "texto": "" }
+      },
+      "reflexion": "Jesús amplía la idea de familia: quien cumple la voluntad del Padre es su hermano, hermana y madre. La fe nos hace pertenecer a una familia más grande que los lazos de sangre. Vivamos hoy como verdaderos hermanos de quienes comparten el camino de la fe."
+    },
+    {
+      "fecha": "2026-07-22",
+      "tiempo_liturgico": "Tiempo Ordinario, XVI semana",
+      "color": "blanco",
+      "santo": "Santa María Magdalena",
+      "lecturas": {
+        "primera": { "cita": "Cantar de los Cantares 3, 1-4", "texto": "" },
+        "salmo": { "cita": "Salmo 62, 2. 3-4. 5-6. 8-9", "texto": "" },
+        "evangelio": { "cita": "Juan 20, 1-2. 11-18", "texto": "" }
+      },
+      "reflexion": "María Magdalena busca a Jesús con lágrimas junto al sepulcro vacío hasta que él la llama por su nombre y ella lo reconoce. Apóstol de los Apóstoles, es la primera en anunciar la Resurrección. Que su amor perseverante nos enseñe a buscar a Cristo incluso cuando parece ausente."
+    },
+    {
+      "fecha": "2026-07-23",
+      "tiempo_liturgico": "Tiempo Ordinario, XVI semana",
+      "color": "verde",
+      "santo": "Jueves de la XVI Semana del Tiempo Ordinario",
+      "lecturas": {
+        "primera": { "cita": "Jeremías 2, 1-3. 7-8. 12-13", "texto": "" },
+        "salmo": { "cita": "Salmo 35, 6-7ab. 8-9. 10-11", "texto": "" },
+        "evangelio": { "cita": "Mateo 13, 10-17", "texto": "" }
+      },
+      "reflexion": "Jesús explica que habla en parábolas para que quien de verdad quiera ver y oír pueda comprender los misterios del Reino. No es un lenguaje que oculta, sino que invita a buscar con el corazón abierto. Pidamos la disposición interior necesaria para escuchar su Palabra sin endurecer el oído."
+    },
+    {
+      "fecha": "2026-07-24",
+      "tiempo_liturgico": "Tiempo Ordinario, XVI semana",
+      "color": "verde",
+      "santo": "Viernes de la XVI Semana del Tiempo Ordinario",
+      "lecturas": {
+        "primera": { "cita": "Jeremías 3, 14-17", "texto": "" },
+        "salmo": { "cita": "Jeremías 31, 10. 11-12ab. 13", "texto": "" },
+        "evangelio": { "cita": "Mateo 13, 18-23", "texto": "" }
+      },
+      "reflexion": "Jesús explica la parábola del sembrador identificando los distintos terrenos con las diversas maneras de acoger su Palabra. Solo la tierra buena, un corazón que escucha y comprende, da fruto abundante. Examinemos hoy qué tipo de tierra somos para la semilla que Dios sigue sembrando en nosotros."
+    },
+    {
+      "fecha": "2026-07-25",
+      "tiempo_liturgico": "Tiempo Ordinario, XVI semana",
+      "color": "rojo",
+      "santo": "Santiago, Apóstol",
+      "lecturas": {
+        "primera": { "cita": "2 Corintios 4, 7-15", "texto": "" },
+        "salmo": { "cita": "Salmo 125, 1-2ab. 2cd-3. 4-5. 6", "texto": "" },
+        "evangelio": { "cita": "Mateo 20, 20-28", "texto": "" }
+      },
+      "reflexion": "La madre de Santiago pide para sus hijos los primeros puestos, y Jesús responde enseñando que la verdadera grandeza está en servir, no en dominar. Santiago aprendió esta lección hasta entregar su vida como mártir por el Evangelio. Que también nosotros busquemos servir antes que ser servidos."
+    },
+    {
+      "fecha": "2026-07-26",
+      "tiempo_liturgico": "Tiempo Ordinario, XVII Domingo (Ciclo C)",
+      "color": "verde",
+      "santo": "XVII Domingo del Tiempo Ordinario",
+      "lecturas": {
+        "primera": { "cita": "1 Reyes 3, 5. 7-12", "texto": "" },
+        "salmo": { "cita": "Salmo 118, 57 y 72. 76-77. 127-128. 129-130", "texto": "" },
+        "segunda": { "cita": "Romanos 8, 28-30", "texto": "" },
+        "evangelio": { "cita": "Mateo 13, 44-52", "texto": "" }
+      },
+      "reflexion": "El tesoro escondido y la perla preciosa nos hablan de un Reino que vale más que cualquier posesión, capaz de reordenar toda una vida cuando se descubre de verdad. Como Salomón, que pidió sabiduría en vez de riquezas, estamos llamados a discernir qué es lo que realmente vale la pena buscar. Que descubramos hoy con alegría el tesoro de la fe."
+    },
+    {
+      "fecha": "2026-07-27",
+      "tiempo_liturgico": "Tiempo Ordinario, XVII semana",
+      "color": "verde",
+      "santo": "Lunes de la XVII Semana del Tiempo Ordinario",
+      "lecturas": {
+        "primera": { "cita": "Jeremías 13, 1-11", "texto": "" },
+        "salmo": { "cita": "Deuteronomio 32, 18-19. 20. 21", "texto": "" },
+        "evangelio": { "cita": "Mateo 13, 31-35", "texto": "" }
+      },
+      "reflexion": "El grano de mostaza, la más pequeña de las semillas, se convierte en un árbol grande; la levadura, oculta en la masa, la hace fermentar toda. El Reino de Dios crece así, desde lo pequeño y silencioso. No despreciemos los gestos humildes de fe: en ellos actúa la fuerza de Dios."
+    },
+    {
+      "fecha": "2026-07-28",
+      "tiempo_liturgico": "Tiempo Ordinario, XVII semana",
+      "color": "verde",
+      "santo": "Martes de la XVII Semana del Tiempo Ordinario",
+      "lecturas": {
+        "primera": { "cita": "Jeremías 14, 17-22", "texto": "" },
+        "salmo": { "cita": "Salmo 78, 8. 9. 11 y 13", "texto": "" },
+        "evangelio": { "cita": "Mateo 13, 36-43", "texto": "" }
+      },
+      "reflexion": "Jesús explica a sus discípulos la parábola de la cizaña: el bien y el mal conviven en el mundo hasta el juicio final, y no nos corresponde a nosotros arrancar antes de tiempo. Confiemos el juicio a Dios y ocupémonos de ser buena semilla. Su paciencia es también una invitación a nuestra propia conversión."
+    },
+    {
+      "fecha": "2026-07-29",
+      "tiempo_liturgico": "Tiempo Ordinario, XVII semana",
+      "color": "blanco",
+      "santo": "Santas Marta, María y Lázaro",
+      "lecturas": {
+        "primera": { "cita": "Jeremías 15, 10. 16-21", "texto": "" },
+        "salmo": { "cita": "Salmo 58, 2-3. 4-5a. 10-11. 17. 18", "texto": "" },
+        "evangelio": { "cita": "Juan 11, 19-27", "texto": "" }
+      },
+      "reflexion": "Marta sale al encuentro de Jesús con su dolor y su fe entera: «Yo creo que tú eres el Mesías». Y recibe la revelación más honda: «Yo soy la resurrección y la vida». La amistad de Marta, María y Lázaro con Jesús nos recuerda que él quiere ser recibido en nuestra propia casa y en nuestro propio duelo."
+    },
+    {
+      "fecha": "2026-07-30",
+      "tiempo_liturgico": "Tiempo Ordinario, XVII semana",
+      "color": "verde",
+      "santo": "Jueves de la XVII Semana del Tiempo Ordinario",
+      "lecturas": {
+        "primera": { "cita": "Jeremías 18, 1-6", "texto": "" },
+        "salmo": { "cita": "Salmo 145, 2abc. 2d-4. 5-6", "texto": "" },
+        "evangelio": { "cita": "Mateo 13, 47-53", "texto": "" }
+      },
+      "reflexion": "La red que recoge peces de toda clase, buenos y malos, nos habla de una Iglesia que acoge a todos hasta el momento de la siega final. No nos corresponde separar antes de tiempo, sino vivir como buena pesca mientras confiamos el juicio a Dios. Que la Iglesia sea siempre red que reúne y no muro que excluye."
+    },
+    {
+      "fecha": "2026-07-31",
+      "tiempo_liturgico": "Tiempo Ordinario, XVII semana",
+      "color": "blanco",
+      "santo": "San Ignacio de Loyola, presbítero",
+      "lecturas": {
+        "primera": { "cita": "Jeremías 26, 1-9", "texto": "" },
+        "salmo": { "cita": "Salmo 68, 5. 8-10. 14", "texto": "" },
+        "evangelio": { "cita": "Mateo 13, 54-58", "texto": "" }
+      },
+      "reflexion": "Jesús no es aceptado en su propia tierra, pues sus paisanos se escandalizan de su sabiduría: «¿No es acaso el hijo del carpintero?». San Ignacio de Loyola, tras su conversión, dedicó su vida a buscar y servir a Dios en todas las cosas, sin dejarse frenar por prejuicios ajenos. Que su lema, «para mayor gloria de Dios», inspire también nuestro modo de vivir la fe cada día."
+    }
+  ]
+}
