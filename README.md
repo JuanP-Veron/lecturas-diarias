@@ -110,6 +110,8 @@ Para una solución completa y lista para copiar (con fallback local, manejo de e
 - Las citas son exactas en su referencia (libro, capítulo, versículos), pero **no se incluye el texto bíblico** en ningún campo `texto`, precisamente para respetar los derechos de autor de las traducciones bíblicas y del Leccionario, que pertenecen a sus editoriales y conferencias episcopales.
 - Las reflexiones pastorales son **contenido original** de este repositorio y pueden usarse y adaptarse libremente por las parroquias que consuman estos datos.
 - Cada parroquia es responsable de completar el campo `texto` con una fuente bíblica que tenga debidamente licenciada, en caso de querer mostrar el texto completo en su sitio web.
+- **Nivel de verificación por mes:** `data/2026/07.json` fue verificado directamente por quien encargó el repositorio contra GCatholic/USCCB. `data/2026/08.json` se generó cruzando el calendario litúrgico universal (GCatholic) con una fuente de citas en español (EWTN); ese archivo incluye un campo `aviso_revision_pastoral` a nivel de mes y, en los días con mayor incertidumbre, un campo `nota_revision` por día. Antes de proclamar o imprimir estas lecturas, la parroquia debe confirmarlas contra su propio Ordo diocesano.
+- El ciclo dominical (A/B/C) de cada domingo se indica en `tiempo_liturgico` (por ejemplo, `Ciclo A`). Para el año 2026, el ciclo dominical real (antes de Adviento) es el **Ciclo A**.
 
 ## Cómo añadir más meses
 

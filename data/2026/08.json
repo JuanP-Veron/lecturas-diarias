@@ -1,0 +1,387 @@
+{
+  "mes": "2026-08",
+  "aviso_revision_pastoral": "Las citas de este mes fueron obtenidas cruzando el calendario litúrgico universal (GCatholic) con las citas bíblicas de una fuente en español (EWTN). A diferencia de julio de 2026 (verificado directamente por el usuario contra GCatholic/USCCB), este archivo no ha recibido esa verificación manual final. Los días marcados con \"nota_revision\" presentan mayor incertidumbre (posibles lecturas propias de un calendario de orden religiosa en vez de la lectura ferial universal, o datos incompletos en la fuente consultada). Se recomienda que la parroquia confirme estas citas contra su Ordo diocesano antes de publicarlas o proclamarlas en la liturgia.",
+  "dias": [
+    {
+      "fecha": "2026-08-01",
+      "tiempo_liturgico": "Tiempo Ordinario, XVII semana",
+      "color": "blanco",
+      "santo": "San Alfonso María de Ligorio, obispo y doctor de la Iglesia",
+      "lecturas": {
+        "primera": { "cita": "Jeremías 26, 11-16. 24", "texto": "" },
+        "salmo": { "cita": "Salmo 68, 15-16. 30-31. 33-34", "texto": "" },
+        "evangelio": { "cita": "Mateo 14, 1-12", "texto": "" }
+      },
+      "reflexion": "El relato de la muerte de Juan el Bautista muestra el miedo de Herodes ante la verdad y su incapacidad de sostener una palabra dada por orgullo. San Alfonso, en cambio, dedicó su vida a anunciar sin miedo la misericordia de Dios a los más sencillos. Que no dejemos que el respeto humano nos impida ser fieles a la verdad."
+    },
+    {
+      "fecha": "2026-08-02",
+      "tiempo_liturgico": "Tiempo Ordinario, XVIII Domingo (Ciclo A)",
+      "color": "verde",
+      "santo": "XVIII Domingo del Tiempo Ordinario",
+      "lecturas": {
+        "primera": { "cita": "Isaías 55, 1-3", "texto": "" },
+        "salmo": { "cita": "Salmo 144, 8-9. 15-16. 17-18", "texto": "" },
+        "segunda": { "cita": "Romanos 8, 35. 37-39", "texto": "" },
+        "evangelio": { "cita": "Mateo 14, 13-21", "texto": "" }
+      },
+      "reflexion": "Ante una multitud hambrienta y unos discípulos que solo ven la escasez, Jesús multiplica lo poco que tienen y a todos les sobra. Dios no necesita abundancia para obrar, solo un corazón dispuesto a poner en sus manos lo que tiene, por pequeño que parezca. Confiemos hoy en que nada de lo que ofrecemos a Dios se pierde."
+    },
+    {
+      "fecha": "2026-08-03",
+      "tiempo_liturgico": "Tiempo Ordinario, XVIII semana",
+      "color": "verde",
+      "santo": "Lunes de la XVIII Semana del Tiempo Ordinario",
+      "lecturas": {
+        "primera": { "cita": "Jeremías 28, 1-17", "texto": "" },
+        "salmo": { "cita": "Salmo 118, 29. 43. 79-80. 95. 102", "texto": "" },
+        "evangelio": { "cita": "Mateo 14, 13-21", "texto": "" }
+      },
+      "reflexion": "La liturgia vuelve hoy sobre la multiplicación de los panes, como para que no quede solo como un recuerdo dominical sino como una invitación diaria: compartir lo poco confiando en que Dios lo hace alcanzar. Cada día podemos ser manos que reparten en lugar de manos que acaparan."
+    },
+    {
+      "fecha": "2026-08-04",
+      "tiempo_liturgico": "Tiempo Ordinario, XVIII semana",
+      "color": "blanco",
+      "santo": "San Juan María Vianney, presbítero",
+      "lecturas": {
+        "primera": { "cita": "Jeremías 30, 1-2. 12-15. 18-22", "texto": "" },
+        "salmo": { "cita": "Salmo 101, 16-21. 29. 22-23", "texto": "" },
+        "evangelio": { "cita": "Mateo 14, 22-36", "texto": "" }
+      },
+      "reflexion": "Pedro se hunde en cuanto aparta los ojos de Jesús y se fija en el viento; aun así, Jesús lo sostiene y le pregunta por su poca fe, no para reprocharlo sino para invitarlo a confiar más. El Santo Cura de Ars pasó su vida sosteniendo en el confesionario a quienes, como Pedro, sentían que se hundían. Que también nosotros extendamos la mano cuando dudamos, en vez de dejar de mirar a Cristo."
+    },
+    {
+      "fecha": "2026-08-05",
+      "tiempo_liturgico": "Tiempo Ordinario, XVIII semana",
+      "color": "verde",
+      "santo": "Miércoles de la XVIII Semana del Tiempo Ordinario",
+      "lecturas": {
+        "primera": { "cita": "Jeremías 31, 1-7", "texto": "" },
+        "salmo": { "cita": "Jeremías 31, 10-13", "texto": "" },
+        "evangelio": { "cita": "Mateo 15, 21-28", "texto": "" }
+      },
+      "reflexion": "La mujer cananea insiste en su petición aun cuando parece recibir una respuesta desalentadora, y su perseverancia en la fe conmueve a Jesús. No siempre las respuestas de Dios llegan al primer intento; la oración persistente forma parte del camino de la fe. Que su humildad y tenacidad sean también las nuestras."
+    },
+    {
+      "fecha": "2026-08-06",
+      "tiempo_liturgico": "Tiempo Ordinario, XVIII semana",
+      "color": "blanco",
+      "santo": "La Transfiguración del Señor",
+      "lecturas": {
+        "primera": { "cita": "Daniel 7, 9-10. 13-14", "texto": "" },
+        "salmo": { "cita": "Salmo 96, 1-2. 5-6. 9", "texto": "" },
+        "evangelio": { "cita": "Mateo 17, 1-9", "texto": "" }
+      },
+      "reflexion": "En el monte, Pedro, Santiago y Juan reciben un anticipo de la gloria de Cristo antes de acompañarlo camino a la cruz. La Transfiguración nos recuerda que el sufrimiento no tiene la última palabra: detrás de la cruz hay resurrección y luz. Guardemos también nosotros esos momentos de luz que Dios nos regala para sostener los momentos oscuros."
+    },
+    {
+      "fecha": "2026-08-07",
+      "tiempo_liturgico": "Tiempo Ordinario, XVIII semana",
+      "color": "verde",
+      "santo": "Viernes de la XVIII Semana del Tiempo Ordinario",
+      "lecturas": {
+        "primera": { "cita": "Nahún 2, 1. 3; 3, 1-3. 6-7", "texto": "" },
+        "salmo": { "cita": "Deuteronomio 32, 35-36. 39. 41", "texto": "" },
+        "evangelio": { "cita": "Mateo 16, 24-28", "texto": "" }
+      },
+      "reflexion": "«El que quiera salvar su vida la perderá, pero el que la pierda por mí la encontrará»: Jesús invita a un modo de vivir que no se aferra a la propia seguridad sino que se entrega. Es una lógica que contradice al mundo, pero que abre a la vida verdadera. Preguntémonos hoy qué estamos dispuestos a perder por seguirlo."
+    },
+    {
+      "fecha": "2026-08-08",
+      "tiempo_liturgico": "Tiempo Ordinario, XVIII semana",
+      "color": "blanco",
+      "santo": "Santo Domingo de Guzmán, presbítero",
+      "nota_revision": "GCatholic registra este día como Memoria en el calendario universal; las citas aquí corresponden a una misa propia (posiblemente de la Orden de Predicadores) y conviene confirmarlas contra el Ordo local antes de usarlas.",
+      "lecturas": {
+        "primera": { "cita": "2 Timoteo 4, 1-5", "texto": "" },
+        "salmo": { "cita": "Salmo 36, 3-6. 30-31", "texto": "" },
+        "evangelio": { "cita": "Mateo 5, 13-16", "texto": "" }
+      },
+      "reflexion": "«Ustedes son la sal de la tierra... ustedes son la luz del mundo»: Santo Domingo entendió su vocación como predicador precisamente así, dando sabor y luz allí donde la fe se apagaba. La imagen de la lámpara sobre el candelero es también una llamada a no esconder la fe por comodidad o miedo. Que nuestra vida ilumine sin necesidad de palabras grandilocuentes."
+    },
+    {
+      "fecha": "2026-08-09",
+      "tiempo_liturgico": "Tiempo Ordinario, XIX Domingo (Ciclo A)",
+      "color": "verde",
+      "santo": "XIX Domingo del Tiempo Ordinario",
+      "lecturas": {
+        "primera": { "cita": "1 Reyes 19, 9. 11-13", "texto": "" },
+        "salmo": { "cita": "Salmo 84, 9. 10. 11-12. 13-14", "texto": "" },
+        "segunda": { "cita": "Romanos 9, 1-5", "texto": "" },
+        "evangelio": { "cita": "Mateo 14, 22-33", "texto": "" }
+      },
+      "reflexion": "Elías no encuentra a Dios en el huracán ni en el terremoto, sino en el susurro de una brisa suave; Pedro, en cambio, se hunde cuando el miedo al viento le hace dudar de Jesús. Ambas lecturas nos hablan de un Dios que no siempre se manifiesta con estruendo, sino que también sostiene en medio de la tormenta a quien se atreve a caminar hacia él. Aprendamos a reconocer su voz también en el silencio."
+    },
+    {
+      "fecha": "2026-08-10",
+      "tiempo_liturgico": "Tiempo Ordinario, XIX semana",
+      "color": "rojo",
+      "santo": "San Lorenzo, diácono y mártir",
+      "lecturas": {
+        "primera": { "cita": "2 Corintios 9, 6-10", "texto": "" },
+        "salmo": { "cita": "Salmo 111, 1-2. 5-9", "texto": "" },
+        "evangelio": { "cita": "Juan 12, 24-26", "texto": "" }
+      },
+      "reflexion": "«Si el grano de trigo no cae en tierra y muere, queda infecundo»: San Lorenzo, diácono de la Iglesia de Roma, entregó su vida en el martirio confiando en esta promesa de Jesús. Servir a los pobres, como él hizo, y entregarse por amor no son pérdidas sino siembra de vida nueva. Pidamos su intercesión por todos los diáconos que hoy sirven a la Iglesia."
+    },
+    {
+      "fecha": "2026-08-11",
+      "tiempo_liturgico": "Tiempo Ordinario, XIX semana",
+      "color": "blanco",
+      "santo": "Santa Clara, virgen",
+      "nota_revision": "GCatholic registra este día como Memoria en el calendario universal; las citas aquí corresponden a una misa propia (posiblemente de tradición franciscana) y conviene confirmarlas contra el Ordo local antes de usarlas.",
+      "lecturas": {
+        "primera": { "cita": "Oseas 2, 16. 17. 21-22", "texto": "" },
+        "salmo": { "cita": "Salmo 44, 11-12. 14-16", "texto": "" },
+        "evangelio": { "cita": "Juan 15, 4-10", "texto": "" }
+      },
+      "reflexion": "«Permanezcan en mí, como yo permanezco en ustedes»: Santa Clara de Asís vivió esta permanencia en una vida contemplativa y pobre, unida a Cristo como el sarmiento a la vid. Sin esa unión, advierte Jesús, no podemos dar fruto alguno. Pidamos hoy la gracia de permanecer, aunque no siempre lo sintamos, confiados en que él permanece primero en nosotros."
+    },
+    {
+      "fecha": "2026-08-12",
+      "tiempo_liturgico": "Tiempo Ordinario, XIX semana",
+      "color": "verde",
+      "santo": "Miércoles de la XIX Semana del Tiempo Ordinario",
+      "lecturas": {
+        "primera": { "cita": "Ezequiel 9, 1-7; 10, 18-22", "texto": "" },
+        "salmo": { "cita": "Salmo 112, 1-2. 3-4. 5-6", "texto": "" },
+        "evangelio": { "cita": "Mateo 18, 15-20", "texto": "" }
+      },
+      "reflexion": "Jesús enseña un camino concreto para la corrección fraterna: hablar primero en privado, buscando restaurar antes que condenar. Y promete estar presente donde dos o tres se reúnen en su nombre, incluso en una conversación difícil. Que nuestras correcciones busquen siempre sanar la relación, no solo señalar el error."
+    },
+    {
+      "fecha": "2026-08-13",
+      "tiempo_liturgico": "Tiempo Ordinario, XIX semana",
+      "color": "verde",
+      "santo": "Jueves de la XIX Semana del Tiempo Ordinario",
+      "nota_revision": "La fuente consultada devolvió una cita muy breve para la primera lectura (Ezequiel 12, 1-2); conviene verificar el rango completo en el Ordo local.",
+      "lecturas": {
+        "primera": { "cita": "Ezequiel 12, 1-2", "texto": "" },
+        "salmo": { "cita": "Salmo 77, 56-59. 61-62", "texto": "" },
+        "evangelio": { "cita": "Mateo 18, 21–19, 1", "texto": "" }
+      },
+      "reflexion": "«¿Cuántas veces tengo que perdonar?... no te digo hasta siete veces, sino hasta setenta veces siete»: Jesús rompe todo cálculo del perdón con la parábola del siervo despiadado. Quien ha sido perdonado de una deuda impagable no puede negar el perdón a quien le debe poco. Examinemos hoy si guardamos alguna deuda que Dios ya nos pide soltar."
+    },
+    {
+      "fecha": "2026-08-14",
+      "tiempo_liturgico": "Tiempo Ordinario, XIX semana",
+      "color": "rojo",
+      "santo": "San Maximiliano María Kolbe, presbítero y mártir",
+      "lecturas": {
+        "primera": { "cita": "1 Juan 3, 13-18", "texto": "" },
+        "salmo": { "cita": "Salmo 115, 1-4. 7-8", "texto": "" },
+        "evangelio": { "cita": "Juan 15, 12-17", "texto": "" }
+      },
+      "reflexion": "«Nadie tiene amor más grande que el que da la vida por sus amigos»: San Maximiliano Kolbe vivió literalmente esta palabra al ofrecer su vida por un desconocido en un campo de exterminio. Su martirio nos recuerda que el amor cristiano, llevado hasta el final, tiene el poder de vencer incluso al odio más extremo. Que su ejemplo nos anime a amar de forma concreta, no solo en palabras."
+    },
+    {
+      "fecha": "2026-08-15",
+      "tiempo_liturgico": "Tiempo Ordinario, XIX semana",
+      "color": "blanco",
+      "santo": "La Asunción de la Santísima Virgen María",
+      "lecturas": {
+        "primera": { "cita": "Apocalipsis 11, 19; 12, 1-6. 10", "texto": "" },
+        "salmo": { "cita": "Salmo 44, 10-12. 16", "texto": "" },
+        "evangelio": { "cita": "Lucas 1, 39-56", "texto": "" }
+      },
+      "reflexion": "María corre a visitar a su prima Isabel y allí entona el Magníficat, un canto de alabanza que proclama la grandeza de Dios y su predilección por los humildes. La Asunción celebra que esa mujer sencilla y fiel ha sido llevada en cuerpo y alma a la gloria, como signo de esperanza para toda la Iglesia. Que su canto de alabanza sea también hoy el nuestro."
+    },
+    {
+      "fecha": "2026-08-16",
+      "tiempo_liturgico": "Tiempo Ordinario, XX Domingo (Ciclo A)",
+      "color": "verde",
+      "santo": "XX Domingo del Tiempo Ordinario",
+      "lecturas": {
+        "primera": { "cita": "Isaías 56, 1. 6-7", "texto": "" },
+        "salmo": { "cita": "Salmo 66, 2-3. 5-6. 8", "texto": "" },
+        "segunda": { "cita": "Romanos 11, 13-15. 29-32", "texto": "" },
+        "evangelio": { "cita": "Mateo 15, 21-28", "texto": "" }
+      },
+      "reflexion": "«Mi casa será llamada casa de oración para todos los pueblos»: Isaías y el Evangelio de la mujer cananea coinciden en abrir la salvación más allá de las fronteras que nosotros mismos trazamos. La fe de esta mujer extranjera conmueve a Jesús y le obtiene lo que pedía. Que la Iglesia sea siempre casa abierta, y no un club de pocos elegidos."
+    },
+    {
+      "fecha": "2026-08-17",
+      "tiempo_liturgico": "Tiempo Ordinario, XX semana",
+      "color": "verde",
+      "santo": "Lunes de la XX Semana del Tiempo Ordinario",
+      "lecturas": {
+        "primera": { "cita": "Ezequiel 24, 15-23", "texto": "" },
+        "salmo": { "cita": "Deuteronomio 32, 18-21", "texto": "" },
+        "evangelio": { "cita": "Mateo 19, 16-22", "texto": "" }
+      },
+      "reflexion": "El joven rico cumple los mandamientos pero se marcha triste cuando Jesús le pide vender todo y seguirlo, porque su corazón está atado a sus posesiones. No es la riqueza en sí lo que impide seguir a Cristo, sino el apego que no permite soltar nada por amor. Preguntémonos qué es aquello que hoy nos cuesta soltar para seguirlo más de cerca."
+    },
+    {
+      "fecha": "2026-08-18",
+      "tiempo_liturgico": "Tiempo Ordinario, XX semana",
+      "color": "verde",
+      "santo": "Martes de la XX Semana del Tiempo Ordinario",
+      "lecturas": {
+        "primera": { "cita": "Ezequiel 28, 1-10", "texto": "" },
+        "salmo": { "cita": "Deuteronomio 32, 26-28. 30. 35-36", "texto": "" },
+        "evangelio": { "cita": "Mateo 19, 23-30", "texto": "" }
+      },
+      "reflexion": "«Es más fácil que un camello pase por el ojo de una aguja, que un rico entre en el Reino de los cielos»: los discípulos se asombran, pero Jesús aclara que lo imposible para los hombres es posible para Dios. Nuestra propia salvación nunca depende solo de nuestro esfuerzo, sino de la gracia que Dios ofrece incluso a quien parece tenerlo todo atado. Confiemos más en su gracia que en nuestras seguridades."
+    },
+    {
+      "fecha": "2026-08-19",
+      "tiempo_liturgico": "Tiempo Ordinario, XX semana",
+      "color": "verde",
+      "santo": "Miércoles de la XX Semana del Tiempo Ordinario",
+      "lecturas": {
+        "primera": { "cita": "Ezequiel 34, 1-11", "texto": "" },
+        "salmo": { "cita": "Salmo 22, 1-6", "texto": "" },
+        "evangelio": { "cita": "Mateo 20, 1-16", "texto": "" }
+      },
+      "reflexion": "El dueño de la viña paga lo mismo a quienes trabajaron toda la jornada y a los que llegaron a última hora, escandalizando nuestra lógica de justicia humana. Dios no mide su generosidad por méritos acumulados, sino que la regala por entero a quien se acerca, aunque sea tarde. Que no midamos con envidia la misericordia que Dios ofrece a los demás."
+    },
+    {
+      "fecha": "2026-08-20",
+      "tiempo_liturgico": "Tiempo Ordinario, XX semana",
+      "color": "blanco",
+      "santo": "San Bernardo, abad y doctor de la Iglesia",
+      "lecturas": {
+        "primera": { "cita": "Ezequiel 36, 23-28", "texto": "" },
+        "salmo": { "cita": "Salmo 50, 12-15. 18-19", "texto": "" },
+        "evangelio": { "cita": "Mateo 22, 1-14", "texto": "" }
+      },
+      "reflexion": "En la parábola del banquete de bodas, el rey invita a todos, buenos y malos, después de que los primeros invitados rechazan la invitación. San Bernardo, gran predicador de la Edad Media, dedicó su vida a atraer a otros hacia ese banquete con la fuerza de su palabra y su ejemplo monástico. Que no rechacemos con excusas la invitación que Dios nos renueva cada día."
+    },
+    {
+      "fecha": "2026-08-21",
+      "tiempo_liturgico": "Tiempo Ordinario, XX semana",
+      "color": "blanco",
+      "santo": "San Pío X, papa",
+      "lecturas": {
+        "primera": { "cita": "Ezequiel 37, 1-14", "texto": "" },
+        "salmo": { "cita": "Salmo 106, 2-3. 4-5. 8-9", "texto": "" },
+        "evangelio": { "cita": "Mateo 22, 34-40", "texto": "" }
+      },
+      "reflexion": "Jesús resume toda la Ley en dos mandamientos inseparables: amar a Dios con todo el corazón y al prójimo como a uno mismo. San Pío X, conocido por acercar la Eucaristía a los niños y a los sencillos, entendió que ese doble amor se alimenta y se vive en la vida sacramental. Que también nosotros midamos nuestro amor a Dios por cómo tratamos a quienes tenemos cerca."
+    },
+    {
+      "fecha": "2026-08-22",
+      "tiempo_liturgico": "Tiempo Ordinario, XX semana",
+      "color": "blanco",
+      "santo": "La Bienaventurada Virgen María Reina",
+      "lecturas": {
+        "primera": { "cita": "Isaías 9, 1-6", "texto": "" },
+        "salmo": { "cita": "Salmo 112, 1-8", "texto": "" },
+        "evangelio": { "cita": "Lucas 1, 26-38", "texto": "" }
+      },
+      "reflexion": "Esta memoria, ocho días después de la Asunción, corona a María como Reina, no por poder terrenal sino por su «sí» pronunciado en la Anunciación. Su reinado se funda en la obediencia humilde de una joven de Nazaret que puso su vida entera al servicio del plan de Dios. Que aprendamos de ella que la verdadera grandeza nace de la disponibilidad al querer de Dios."
+    },
+    {
+      "fecha": "2026-08-23",
+      "tiempo_liturgico": "Tiempo Ordinario, XXI Domingo (Ciclo A)",
+      "color": "verde",
+      "santo": "XXI Domingo del Tiempo Ordinario",
+      "lecturas": {
+        "primera": { "cita": "Isaías 22, 19-23", "texto": "" },
+        "salmo": { "cita": "Salmo 137, 1-3. 6. 8", "texto": "" },
+        "segunda": { "cita": "Romanos 11, 33-36", "texto": "" },
+        "evangelio": { "cita": "Mateo 16, 13-20", "texto": "" }
+      },
+      "reflexion": "«Tú eres Pedro, y sobre esta piedra edificaré mi Iglesia»: la confesión de fe de Pedro se convierte en el fundamento visible sobre el que Cristo construye su comunidad. La fe no es solo una convicción privada, sino algo que se profesa y sostiene a los demás. Pidamos hoy por el Papa, sucesor de Pedro, y por la unidad de toda la Iglesia."
+    },
+    {
+      "fecha": "2026-08-24",
+      "tiempo_liturgico": "Tiempo Ordinario, XXI semana",
+      "color": "rojo",
+      "santo": "San Bartolomé, apóstol",
+      "lecturas": {
+        "primera": { "cita": "Apocalipsis 21, 9-14", "texto": "" },
+        "salmo": { "cita": "Salmo 144, 10-13. 17-18", "texto": "" },
+        "evangelio": { "cita": "Juan 1, 45-51", "texto": "" }
+      },
+      "reflexion": "Natanael duda de que algo bueno pueda salir de Nazaret, pero basta un encuentro personal con Jesús para que su escepticismo se convierta en confesión de fe. San Bartolomé, identificado por la tradición con este Natanael, nos recuerda que los prejuicios ceden ante el encuentro real con Cristo. No dejemos que una primera impresión nos cierre a la sorpresa de Dios."
+    },
+    {
+      "fecha": "2026-08-25",
+      "tiempo_liturgico": "Tiempo Ordinario, XXI semana",
+      "color": "verde",
+      "santo": "Martes de la XXI Semana del Tiempo Ordinario",
+      "nota_revision": "GCatholic no registra una memoria obligatoria universal para este día (queda como feria con memorias opcionales); verificar si el santoral local añade alguna celebración propia.",
+      "lecturas": {
+        "primera": { "cita": "2 Tesalonicenses 2, 1-3. 14-17", "texto": "" },
+        "salmo": { "cita": "Salmo 95, 10-13", "texto": "" },
+        "evangelio": { "cita": "Mateo 23, 23-26", "texto": "" }
+      },
+      "reflexion": "Jesús denuncia a quienes cuidan minuciosamente los pequeños detalles de la ley y descuidan lo esencial: la justicia, la misericordia y la fidelidad. Es una advertencia contra una fe reducida a apariencias y cumplimientos externos. Que nuestra práctica religiosa nunca pierda de vista lo que realmente importa a Dios."
+    },
+    {
+      "fecha": "2026-08-26",
+      "tiempo_liturgico": "Tiempo Ordinario, XXI semana",
+      "color": "verde",
+      "santo": "Miércoles de la XXI Semana del Tiempo Ordinario",
+      "lecturas": {
+        "primera": { "cita": "2 Tesalonicenses 3, 6-10. 16-18", "texto": "" },
+        "salmo": { "cita": "Salmo 127, 1-2. 4-5", "texto": "" },
+        "evangelio": { "cita": "Mateo 23, 27-32", "texto": "" }
+      },
+      "reflexion": "«Sepulcros blanqueados, hermosos por fuera pero llenos de podredumbre por dentro»: la imagen es dura, pero apunta a la coherencia entre lo que mostramos y lo que somos. Jesús no busca apariencias impecables sino corazones verdaderos. Pidamos la gracia de una fe que no se quede en la fachada."
+    },
+    {
+      "fecha": "2026-08-27",
+      "tiempo_liturgico": "Tiempo Ordinario, XXI semana",
+      "color": "blanco",
+      "santo": "Santa Mónica",
+      "lecturas": {
+        "primera": { "cita": "1 Corintios 1, 1-9", "texto": "" },
+        "salmo": { "cita": "Salmo 144, 2-7", "texto": "" },
+        "evangelio": { "cita": "Mateo 24, 42-51", "texto": "" }
+      },
+      "reflexion": "«Estén preparados, porque el Hijo del hombre vendrá cuando menos lo esperen»: Santa Mónica vivió esta vigilancia orando durante años por la conversión de su hijo Agustín, sin perder nunca la esperanza. Su perseverancia nos enseña que la oración constante, aunque parezca no dar fruto, prepara el terreno para la gracia de Dios. Que su ejemplo sostenga a tantos padres que hoy oran por sus hijos."
+    },
+    {
+      "fecha": "2026-08-28",
+      "tiempo_liturgico": "Tiempo Ordinario, XXI semana",
+      "color": "blanco",
+      "santo": "San Agustín, obispo y doctor de la Iglesia",
+      "lecturas": {
+        "primera": { "cita": "1 Corintios 1, 17-25", "texto": "" },
+        "salmo": { "cita": "Salmo 32, 1-2. 4-5. 10-11", "texto": "" },
+        "evangelio": { "cita": "Mateo 25, 1-13", "texto": "" }
+      },
+      "reflexion": "La parábola de las diez vírgenes distingue entre estar presentes y estar realmente preparados, con el aceite necesario para sostener la espera. San Agustín, hijo de las lágrimas y oraciones de su madre Mónica, tardó en encontrar esa lámpara encendida, pero cuando la halló, ardió con una de las fes más fecundas de la historia de la Iglesia. Que no confundamos la apariencia de fe con la vigilancia real del corazón."
+    },
+    {
+      "fecha": "2026-08-29",
+      "tiempo_liturgico": "Tiempo Ordinario, XXI semana",
+      "color": "rojo",
+      "santo": "El Martirio de San Juan Bautista",
+      "lecturas": {
+        "primera": { "cita": "Jeremías 1, 17-19", "texto": "" },
+        "salmo": { "cita": "Salmo 70, 1-6. 15. 17", "texto": "" },
+        "evangelio": { "cita": "Marcos 6, 17-29", "texto": "" }
+      },
+      "reflexion": "Juan el Bautista muere decapitado por denunciar sin miedo una injusticia, víctima de la vanidad y la cobardía de quienes tenían el poder de detenerlo. Su martirio recuerda que anunciar la verdad, incluso a quienes gobiernan, puede tener un precio alto. Pidamos su intercesión por quienes hoy sufren persecución por defender la justicia y la verdad."
+    },
+    {
+      "fecha": "2026-08-30",
+      "tiempo_liturgico": "Tiempo Ordinario, XXII Domingo (Ciclo A)",
+      "color": "verde",
+      "santo": "XXII Domingo del Tiempo Ordinario",
+      "lecturas": {
+        "primera": { "cita": "Jeremías 20, 7-9", "texto": "" },
+        "salmo": { "cita": "Salmo 62, 2-6. 8-9", "texto": "" },
+        "segunda": { "cita": "Romanos 12, 1-2", "texto": "" },
+        "evangelio": { "cita": "Mateo 16, 21-27", "texto": "" }
+      },
+      "reflexion": "Pedro, que acababa de confesar a Jesús como el Mesías, ahora intenta disuadirlo de la cruz, y recibe una reprensión fuerte: «no piensas como Dios, sino como los hombres». Seguir a Cristo implica aceptar que la cruz forma parte del camino, no un accidente que evitar. Que aprendamos, como Jeremías, a no callar la Palabra aunque nos cueste llevarla."
+    },
+    {
+      "fecha": "2026-08-31",
+      "tiempo_liturgico": "Tiempo Ordinario, XXII semana",
+      "color": "verde",
+      "santo": "Lunes de la XXII Semana del Tiempo Ordinario",
+      "lecturas": {
+        "primera": { "cita": "1 Corintios 2, 1-5", "texto": "" },
+        "salmo": { "cita": "Salmo 118, 97-102", "texto": "" },
+        "evangelio": { "cita": "Lucas 4, 16-30", "texto": "" }
+      },
+      "reflexion": "En la sinagoga de Nazaret, sus propios paisanos rechazan a Jesús porque solo ven en él «al hijo de José», incapaces de reconocer al profeta que tienen delante. La cercanía y la familiaridad a veces nos impiden ver la novedad que Dios quiere obrar en lo cotidiano. Pidamos ojos nuevos para reconocer a Cristo también en lo que nos resulta demasiado conocido."
+    }
+  ]
+}

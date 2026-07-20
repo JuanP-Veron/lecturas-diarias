@@ -51,7 +51,7 @@
     },
     {
       "fecha": "2026-07-05",
-      "tiempo_liturgico": "Tiempo Ordinario, XIV Domingo (Ciclo C)",
+      "tiempo_liturgico": "Tiempo Ordinario, XIV Domingo (Ciclo A)",
       "color": "verde",
       "santo": "XIV Domingo del Tiempo Ordinario",
       "lecturas": {
@@ -136,7 +136,7 @@
     },
     {
       "fecha": "2026-07-12",
-      "tiempo_liturgico": "Tiempo Ordinario, XV Domingo (Ciclo C)",
+      "tiempo_liturgico": "Tiempo Ordinario, XV Domingo (Ciclo A)",
       "color": "verde",
       "santo": "XV Domingo del Tiempo Ordinario",
       "lecturas": {
@@ -221,7 +221,7 @@
     },
     {
       "fecha": "2026-07-19",
-      "tiempo_liturgico": "Tiempo Ordinario, XVI Domingo (Ciclo C)",
+      "tiempo_liturgico": "Tiempo Ordinario, XVI Domingo (Ciclo A)",
       "color": "verde",
       "santo": "XVI Domingo del Tiempo Ordinario",
       "lecturas": {
@@ -306,7 +306,7 @@
     },
     {
       "fecha": "2026-07-26",
-      "tiempo_liturgico": "Tiempo Ordinario, XVII Domingo (Ciclo C)",
+      "tiempo_liturgico": "Tiempo Ordinario, XVII Domingo (Ciclo A)",
       "color": "verde",
       "santo": "XVII Domingo del Tiempo Ordinario",
       "lecturas": {
