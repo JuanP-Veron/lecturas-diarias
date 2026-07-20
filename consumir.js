@@ -14,7 +14,15 @@
  *   <div id="lectura-segunda"></div>
  *   <div id="lectura-evangelio"></div>
  *   <div id="lectura-reflexion"></div>
+ *   <a id="lectura-enlace-completo"></a>
  *   <script src="consumir.js"></script>
+ *
+ * Nota sobre el texto completo: el campo "texto" de cada lectura llega
+ * siempre vacío desde el JSON (ver README, sección "Fuentes y licencia").
+ * En vez de mostrar el texto bíblico copiado, este script enlaza a la
+ * página oficial y gratuita de Vatican News para que el visitante lea
+ * el texto completo del día sin que este repositorio redistribuya
+ * ninguna traducción con derechos de autor.
  */
 
 // --- CONFIGURACIÓN ---------------------------------------------------------
@@ -94,6 +102,17 @@ async function getReadingByDate(fechaISO) {
   return dia || null;
 }
 
+/**
+ * Construye el enlace a la página oficial de Vatican News con el texto
+ * completo de las lecturas del día (fuente gratuita de la Santa Sede).
+ * Se enlaza en vez de copiar el texto para no redistribuir traducciones
+ * bíblicas con derechos de autor.
+ */
+function construirEnlaceEvangelioVaticanNews(fechaISO) {
+  const [anio, mes, dia] = fechaISO.split('-');
+  return `https://www.vaticannews.va/es/evangelio-de-hoy/${anio}/${mes}/${dia}.html`;
+}
+
 // --- RENDERIZADO EN EL DOM ---------------------------------------------------
 
 /**
@@ -153,6 +172,14 @@ async function mostrarLecturaDeHoy() {
 
   establecerTexto('lectura-evangelio', `Evangelio: ${lectura.lecturas.evangelio.cita}`);
   establecerTexto('lectura-reflexion', lectura.reflexion);
+
+  const enlaceCompleto = document.getElementById('lectura-enlace-completo');
+  if (enlaceCompleto) {
+    enlaceCompleto.href = construirEnlaceEvangelioVaticanNews(fechaHoy);
+    enlaceCompleto.textContent = 'Leer el texto completo de las lecturas de hoy →';
+    enlaceCompleto.target = '_blank';
+    enlaceCompleto.rel = 'noopener noreferrer';
+  }
 }
 
 // --- INICIO AUTOMÁTICO --------------------------------------------------------
@@ -172,6 +199,7 @@ if (typeof module !== 'undefined' && module.exports) {
     construirUrlLocal,
     obtenerDatosMes,
     getReadingByDate,
+    construirEnlaceEvangelioVaticanNews,
     mostrarLecturaDeHoy,
   };
 }

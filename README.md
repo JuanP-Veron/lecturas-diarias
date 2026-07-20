@@ -104,6 +104,21 @@ obtenerLecturasDeHoy();
 
 Para una solución completa y lista para copiar (con fallback local, manejo de errores y renderizado en el DOM), consulta [`consumir.js`](./consumir.js).
 
+## Cómo mostrar el texto completo de las lecturas
+
+Como el campo `texto` siempre llega vacío (ver más abajo), `consumir.js` no copia ningún texto bíblico: en su lugar construye un enlace a la página oficial y gratuita de **Vatican News** ("Evangelio del día") para la fecha correspondiente, por ejemplo:
+
+```
+https://www.vaticannews.va/es/evangelio-de-hoy/2026/08/01.html
+```
+
+Esto es legal porque solo se enlaza a la página, no se redistribuye el texto. Si añades en tu HTML un elemento `<a id="lectura-enlace-completo"></a>`, `consumir.js` lo rellena automáticamente con el enlace del día y el texto "Leer el texto completo de las lecturas de hoy →".
+
+Otras alternativas si necesitas el texto embebido directamente en tu página:
+
+- **Traducción de dominio público**: rellenar `texto` con una traducción sin derechos de autor (p. ej. Torres Amat 1825 o Reina-Valera 1909). Es legal reproducirla íntegra, pero el lenguaje es arcaico y no es la traducción litúrgica oficial.
+- **Texto propio de la parroquia**: cada parroquia puede completar el campo `texto` en su propia copia local del JSON (no en este repositorio público) usando su Misal/Leccionario ya autorizado para uso litúrgico. Esto nunca debe hacerse en el repositorio público compartido vía CDN, solo en una copia privada del sitio parroquial.
+
 ## Fuentes y licencia de los datos
 
 - Las citas bíblicas y los datos litúrgicos (tiempo litúrgico, color, santoral) han sido verificados contra el **Leccionario Romano** y calendarios litúrgicos oficiales, contrastando con **GCatholic** y **USCCB** (United States Conference of Catholic Bishops).
