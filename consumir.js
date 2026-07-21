@@ -15,26 +15,14 @@
  *   <div id="lectura-evangelio"></div>
  *   <div id="lectura-reflexion"></div>
  *   <a id="lectura-enlace-completo"></a>
- *   <div id="lectura-texto-completo"></div>
  *   <script src="consumir.js"></script>
  *
  * Nota sobre el texto completo: el campo "texto" de cada lectura llega
  * siempre vacío desde el JSON (ver README, sección "Fuentes y licencia").
- * Este repositorio nunca guarda ni redistribuye texto bíblico con derechos
- * de autor. En su lugar, este script trae el texto EN VIVO (en cada carga
- * de página, sin guardarlo nunca) desde el feed RSS oficial en español de
- * la USCCB (Leccionario, "utilizado con permiso"), que la propia USCCB
- * autoriza mostrar en sitios de terceros sin pedir permiso, siempre que el
- * sitio no condicione el acceso a un pago. Si esa fuente no responde, el
- * script cae de vuelta al enlace a Vatican News (ver más abajo).
- *
- * Aviso técnico: el feed de USCCB no habilita CORS, así que el navegador
- * bloquea el fetch directo desde el dominio de la parroquia. Este script
- * usa un proxy CORS público (allorigins.win) para esquivarlo. Es una
- * dependencia de un tercero gratuito, no garantizado: puede ser lento,
- * fallar o desaparecer. Si eso ocurre, cambia PROXY_CORS por tu propio
- * proxy (ver README) o simplemente deja que el script use el enlace de
- * respaldo a Vatican News, que no depende de ningún proxy.
+ * En vez de mostrar el texto bíblico copiado, este script enlaza a la
+ * página oficial y gratuita de Vatican News para que el visitante lea
+ * el texto completo del día sin que este repositorio redistribuya
+ * ninguna traducción con derechos de autor.
  */
 
 // --- CONFIGURACIÓN ---------------------------------------------------------
@@ -43,15 +31,6 @@
 const USUARIO_GITHUB = '[usuario]';
 const REPO_GITHUB = 'lecturas-diarias';
 const RAMA = 'main';
-
-// Feed RSS oficial de la USCCB con las lecturas diarias en español,
-// texto completo, "utilizado con permiso" del Leccionario oficial.
-const URL_RSS_USCCB = 'https://bible.usccb.org/es/lecturas.rss';
-
-// Proxy CORS público usado solo para esquivar la falta de cabeceras CORS
-// del feed de USCCB. Sustitúyelo por tu propio proxy si necesitas más
-// fiabilidad (ver aviso técnico en la cabecera de este archivo).
-const PROXY_CORS = 'https://api.allorigins.win/raw?url=';
 
 // --- FUNCIONES DE FECHA -----------------------------------------------------
 
@@ -134,46 +113,6 @@ function construirEnlaceEvangelioVaticanNews(fechaISO) {
   return `https://www.vaticannews.va/es/evangelio-de-hoy/${anio}/${mes}/${dia}.html`;
 }
 
-/**
- * Construye el sufijo "MMDDAA.cfm" que la USCCB usa para identificar cada
- * día en los enlaces de su feed RSS, a partir de una fecha "YYYY-MM-DD".
- */
-function construirSufijoFechaUSCCB(fechaISO) {
-  const [anio, mes, dia] = fechaISO.split('-');
-  return `${mes}${dia}${anio.slice(2)}.cfm`;
-}
-
-/**
- * Descarga el feed RSS en español de la USCCB (a través del proxy CORS) y
- * devuelve { tituloDia, descripcionHtml } del día pedido, o null si esa
- * fecha no aparece en el feed (el feed solo cubre unos pocos días).
- * Lanza un error si el feed o el proxy no responden.
- */
-async function obtenerLecturaCompletaUSCCB(fechaISO) {
-  const respuesta = await fetch(PROXY_CORS + encodeURIComponent(URL_RSS_USCCB));
-  if (!respuesta.ok) throw new Error(`Respuesta HTTP no válida: ${respuesta.status}`);
-
-  const xmlTexto = await respuesta.text();
-  const xml = new DOMParser().parseFromString(xmlTexto, 'application/xml');
-
-  if (xml.querySelector('parsererror')) {
-    throw new Error('No se pudo interpretar el feed RSS de la USCCB.');
-  }
-
-  const sufijo = construirSufijoFechaUSCCB(fechaISO);
-  const item = Array.from(xml.querySelectorAll('item')).find((it) => {
-    const enlace = it.querySelector('link');
-    return enlace && enlace.textContent.includes(sufijo);
-  });
-
-  if (!item) return null;
-
-  return {
-    tituloDia: item.querySelector('title').textContent,
-    descripcionHtml: item.querySelector('description').textContent,
-  };
-}
-
 // --- RENDERIZADO EN EL DOM ---------------------------------------------------
 
 /**
@@ -241,23 +180,6 @@ async function mostrarLecturaDeHoy() {
     enlaceCompleto.target = '_blank';
     enlaceCompleto.rel = 'noopener noreferrer';
   }
-
-  const contenedorTextoCompleto = document.getElementById('lectura-texto-completo');
-  if (contenedorTextoCompleto) {
-    try {
-      const lecturaCompleta = await obtenerLecturaCompletaUSCCB(fechaHoy);
-      if (lecturaCompleta) {
-        // El HTML viene del feed oficial de la USCCB (Leccionario, "utilizado
-        // con permiso"); se muestra tal cual, incluyendo su propio aviso de
-        // copyright, sin guardarlo nunca en este repositorio.
-        contenedorTextoCompleto.innerHTML = lecturaCompleta.descripcionHtml;
-      }
-    } catch (errorUSCCB) {
-      // Fallo esperable si el proxy CORS no responde: no es un error fatal,
-      // el enlace a Vatican News ya montado arriba sigue funcionando.
-      console.warn('No se pudo cargar el texto completo en vivo desde USCCB:', errorUSCCB.message);
-    }
-  }
 }
 
 // --- INICIO AUTOMÁTICO --------------------------------------------------------
@@ -278,8 +200,6 @@ if (typeof module !== 'undefined' && module.exports) {
     obtenerDatosMes,
     getReadingByDate,
     construirEnlaceEvangelioVaticanNews,
-    construirSufijoFechaUSCCB,
-    obtenerLecturaCompletaUSCCB,
     mostrarLecturaDeHoy,
   };
 }

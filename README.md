@@ -114,12 +114,6 @@ https://www.vaticannews.va/es/evangelio-de-hoy/2026/08/01.html
 
 Esto es legal porque solo se enlaza a la página, no se redistribuye el texto. Si añades en tu HTML un elemento `<a id="lectura-enlace-completo"></a>`, `consumir.js` lo rellena automáticamente con el enlace del día y el texto "Leer el texto completo de las lecturas de hoy →".
 
-### Texto completo embebido (en vivo, desde el feed oficial de la USCCB)
-
-Si además añades `<div id="lectura-texto-completo"></div>`, `consumir.js` intenta traer el texto completo **en vivo, en cada carga de página** (nunca se guarda en este repositorio) desde el feed RSS oficial en español de la USCCB: `https://bible.usccb.org/es/lecturas.rss`. Ese feed contiene el texto íntegro de cada lectura, tomado del Leccionario oficial ("utilizado con permiso" de la Comisión Episcopal de Pastoral Litúrgica de la Conferencia Episcopal Mexicana), y la propia USCCB autoriza por escrito mostrarlo en sitios de terceros sin pedir permiso, siempre que el sitio no condicione el acceso a un pago (ver [usccb.org/subscribe/rss](https://www.usccb.org/subscribe/rss)).
-
-**Aviso técnico importante:** el feed de USCCB no tiene habilitado CORS, así que el navegador bloquea el `fetch()` directo desde el dominio de la parroquia. `consumir.js` usa por defecto un proxy CORS público y gratuito (`api.allorigins.win`) para esquivar esto — en pruebas reales este proxy respondió con éxito en algunos intentos y con error 500/520 en otros, así que **no es fiable para producción**. Por eso el fetch está envuelto en `try/catch`: si falla, el `div` simplemente queda vacío y el enlace a Vatican News (más arriba) sigue funcionando igual. Si tu parroquia necesita algo más estable, sustituye la constante `PROXY_CORS` en `consumir.js` por un proxy propio (por ejemplo, un archivo PHP de una línea en tu propio hosting que haga `file_get_contents` del feed y lo devuelva) — así evitas depender de un servicio de terceros.
-
 Otras alternativas si necesitas el texto embebido directamente en tu página:
 
 - **Traducción de dominio público**: rellenar `texto` con una traducción sin derechos de autor (p. ej. Torres Amat 1825 o Reina-Valera 1909). Es legal reproducirla íntegra, pero el lenguaje es arcaico y no es la traducción litúrgica oficial.
